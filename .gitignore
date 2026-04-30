@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+.DS_Store
+venv/
+.venv/
+*.log
+airflow/logs/
+airflow/plugins/
+data/reviews.csv
+data/products.csv
