@@ -107,3 +107,17 @@ GitHub Actions runs on every push to main:
 2. Installs dependencies
 3. Runs test suite
 4. Builds Docker image
+
+## Screenshots
+
+### Airflow DAG — all tasks successful
+![Airflow DAG](screenshots/airflow_dag.png)
+
+### Grafana Monitoring Dashboard
+![Grafana Dashboard](screenshots/grafana_dashboard.png)
+
+### Prometheus Targets
+![Prometheus Targets](screenshots/prometheus_targets.png)
+
+### API Prediction Response
+![API Predict](screenshots/api_predict.png)
